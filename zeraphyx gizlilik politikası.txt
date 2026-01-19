@@ -1,0 +1,43 @@
+🔒 Gizlilik Politikası – Z E R A P H Y X
+
+Z E R A P H Y X, Discord sunucularında moderasyon ve güvenlik hizmetleri sunar.
+
+Toplanan Veriler:
+
+Sunucu ID
+
+Kanal ID
+
+Kullanıcı ID (sadece komut ve moderasyon işlemleri için)
+
+Veri Kullanımı:
+
+Sunucu güvenliği
+
+Spam ve yetki koruma
+
+Bot komutlarının çalışması
+
+Veri Paylaşımı:
+
+Hiçbir veri üçüncü kişilerle paylaşılmaz veya satılmaz.
+
+Veri Güvenliği:
+
+Veriler güvenli şekilde saklanır.
+
+Yetkisiz erişime karşı korunur.
+
+Veri Silme:
+
+Sunucu sahibi talep ettiğinde veriler silinir.
+
+Bot sunucudan kaldırıldığında veriler otomatik silinir.
+
+Değişiklikler:
+
+Gizlilik politikası gerektiğinde güncellenebilir.
+
+İletişim:
+
+Discord üzerinden bot sahibi ile iletişime geçilebilir.
