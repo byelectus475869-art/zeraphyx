@@ -1,0 +1,22 @@
+Terms of Service – Z E R A P H Y X
+
+By using the Z E R A P H Y X Discord bot, you agree to the following terms.
+
+Usage:
+- The bot is provided "as is".
+- You may not use the bot for illegal, abusive, or malicious activities.
+- Misuse of the bot may result in restricted access.
+
+Data:
+- The bot only stores data necessary for its functionality.
+- Data handling is explained in the Privacy Policy.
+
+Liability:
+- The developer is not responsible for any damages caused by the use of the bot.
+- Downtime or data loss may occur without prior notice.
+
+Changes:
+- These terms may be updated at any time.
+
+Contact:
+- For questions, contact the bot developer via Discord.
